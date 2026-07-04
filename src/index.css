@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #111827);
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+/* SOFT GLOW BACKGROUNDS */
+.shape {
+  position: fixed;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  filter: blur(130px);
+  opacity: 0.35;
+  z-index: -1;
+}
+
+.shape1 { background: #10b981; top: -150px; left: -150px; }
+.shape2 { background: #f59e0b; bottom: -150px; right: -150px; }
+
+/* NAVBAR (GLASS DARK STYLE) */
+.navbar {
+  width: 90%;
+  margin: 20px auto;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(17, 24, 39, 0.7);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+}
+
+/* BUTTON (GREEN PREMIUM GRADIENT) */
+.btn {
+  background: linear-gradient(90deg, #10b981, #f59e0b);
+  color: #0f172a;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(16,185,129,0.3);
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+  color: #f9fafb;
+}
+
+/* TEXT */
+p {
+  color: #cbd5e1;
+}
+
+/* CARD (DARK GLASS STYLE) */
+.card {
+  background: rgba(17, 24, 39, 0.6);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #10b981;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ANIMATION */
+.fade {
+  animation: fadeUp 0.7s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* LINKS */
+a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #10b981;
+}

@@ -1,0 +1,34 @@
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 80px 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  padding: 30px 40px;
+  border-radius: 18px;
+  text-align: center;
+  width: 200px;
+  transition: 0.4s;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.box:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.box h2 {
+  font-size: 34px;
+  background: linear-gradient(90deg, #7c3aed, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.box p {
+  color: #475569;
+}
